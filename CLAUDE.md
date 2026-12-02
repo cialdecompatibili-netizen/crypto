@@ -113,3 +113,5 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 ## Pipeline e foto (valide per ogni clone)
 - Contenuti: `python automation/sviluppa.py` (esegue `automation/contenuti_*.py` del sito, permalink, hash lingue, controlli, commit+push). Nessun nome sito fisso.
 - Foto prodotti con Gemini API: `docs/IMMAGINI.md` (stile per sito in `_data/foto_prompt.json`, motore unico in `Desktop\gemini_auto`).
+
+- 02/12/2026 ARTICOLO ENCICLOPEDIA VELOCE (Bitcoin, Wallet): 1) 2 ricerche web per le cifre; 2) scrivere IT in _posts/ e EN in en/_posts/ (stesso ref, link interni con relative_url, EN cex-dex sta sotto /en/blog/enciclopedia/); 3) guardare la copertina con read_file; 4) allinea_hash.py en + permalink_articoli.py --apply + controllo.ps1; 5) aggiornare tabella in PROGETTO_CRYPTOMAGAZINE.md; 6) ..\pubblica.ps1 con -Files espliciti. Niente prezzi o numeri di mercato nei testi.
