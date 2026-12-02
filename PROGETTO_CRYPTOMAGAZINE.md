@@ -31,6 +31,9 @@ Regole di tono: formale, tecnico ma chiaro (vedi linea editoriale). Distinguere 
 - Crypto su exchange: CEX vs DEX -> /blog/enciclopedia/crypto-su-exchange-sicuro-cex-dex/
 - PILOTA 1/11/2026: Circle congela USDC dopo hack Binance -> /blog/news/hack-binance-fbi-secret-service-circle-congela-usdc/ (da titolo Decrypt "Secret Service, FBI Join Binance Hack Probe as Circle Freezes $823 Million")
 
+- Bitcoin (enciclopedia, 2/12/2026) -> /blog/enciclopedia/bitcoin-btc-cose-e-come-funziona/
+- Pronta ma non ancora usata: copertina assets/images/blog/wallet-custodia-chiavi.webp (per articolo su wallet e custodia chiavi)
+
 ## Da fare / idee dal feed (1/11/2026)
 - Bitcoin ETF: deflussi dopo l'hack di Binance
 - Perche' Bitcoin non e' crollato come nel 2018 dopo un hack
