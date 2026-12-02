@@ -1,6 +1,8 @@
 ---
 layout: single
 title: "Contact"
+seo_title: "Contact"
+seo_description: "Contact the Crypto Magazine editorial team for tips, corrections and collaborations."
 ref: contatti
 lang: en
 locale: en

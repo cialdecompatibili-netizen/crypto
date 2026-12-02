@@ -1,5 +1,6 @@
 ---
 title: "Categorie"
+noindex: true
 layout: single
 permalink: /categories/
 author_profile: false

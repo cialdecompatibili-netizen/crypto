@@ -1,7 +1,8 @@
 ---
 layout: single
 title: "About us"
-description: "About us and what we do."
+seo_title: "About us"
+seo_description: "Crypto Magazine is an Italian magazine on cryptocurrencies, security and privacy: source-checked content, a technical tone and no investment advice."
 author_profile: false
 ref: azienda
 lang: en

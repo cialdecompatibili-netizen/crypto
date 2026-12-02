@@ -5,7 +5,7 @@ author_profile: false
 title: Shop
 description: Choose products, set the quantity and add them to the cart.
 ecommerce: true
-noindex: false
+noindex: true
 ref: shop-negozio
 lang: en
 locale: en

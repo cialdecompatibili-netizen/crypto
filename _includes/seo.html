@@ -39,10 +39,14 @@ Per trovare hreflang e sitemap: cerca 'hreflang' in _includes e il file sitemap.
   {% endif %}
 {% endif %}
 
+{% comment %} Nome nel titolo = brand da _config.yml (il dominio resta solo fallback). Home senza title: seo_home_title (lingua base) o languages.yml home_title (altre lingue). {% endcomment %}
+{% assign seo_brand = site.brand | default: site_name %}
 {% if seo_title %}
-  {% assign seo_title_full = seo_title | append: ' - ' | append: site_name %}
+  {% assign seo_title_full = seo_title | append: ' - ' | append: seo_brand %}
 {% else %}
-  {% assign seo_title_full = site_name %}
+  {% if seo_lang == site.default_lang %}{% assign seo_home = site.seo_home_title %}{% else %}{% assign seo_home = site.data.languages[seo_lang].home_title %}{% endif %}
+  {% assign seo_title = seo_home | default: seo_brand %}
+  {% assign seo_title_full = seo_title %}
 {% endif %}
 
 <!-- CMSPush SEO Plugin -->
@@ -68,7 +72,7 @@ Per trovare hreflang e sitemap: cerca 'hreflang' in _includes e il file sitemap.
 <meta property="og:title"       content="{{ seo_title | escape }}">
 <meta property="og:url"         content="{{ seo_url }}">
 <meta property="og:locale"      content="{{ page.locale | default: seo_lang }}">
-<meta property="og:site_name"   content="{{ site_name | escape }}">
+<meta property="og:site_name"   content="{{ seo_brand | escape }}">
 {% if seo_description %}
   <meta property="og:description" content="{{ seo_description | truncate: 200 | escape }}">
 {% endif %}

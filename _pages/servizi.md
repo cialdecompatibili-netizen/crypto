@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Servizi"
+noindex: true
 permalink: /servizi/
 ref: servizi
 author_profile: false

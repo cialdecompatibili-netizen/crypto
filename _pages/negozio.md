@@ -7,7 +7,7 @@ title: Negozio
 permalink: /negozio/
 description: Scegli i prodotti, indica la quantità e aggiungili al carrello.
 ecommerce: true
-noindex: false
+noindex: true
 ---
 {%- assign nz_lh = '/' -%}{%- if page.lang and page.lang != site.default_lang -%}{%- assign nz_lh = '/' | append: page.lang | append: '/' -%}{%- endif -%}
 {% if site.ecommerce == true %}

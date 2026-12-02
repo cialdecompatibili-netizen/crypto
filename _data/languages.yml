@@ -2,7 +2,8 @@ it:
   name: Italiano
 en:
   name: English
-  description: "Short description of the site (shown in search engines)."
+  description: "Crypto Magazine: news, guides and analysis on cryptocurrencies, blockchain, security and privacy. Encyclopedia and regulation explained with verified sources."
+  home_title: "Crypto Magazine: cryptocurrencies, privacy and blockchain security"
 de:
   name: Deutsch
 fr:

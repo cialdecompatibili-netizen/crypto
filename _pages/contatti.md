@@ -2,6 +2,8 @@
 ref: contatti
 layout: single
 title: "Contatti"
+seo_title: "Contatti"
+seo_description: "Contatta la redazione di Crypto Magazine per segnalazioni, correzioni e collaborazioni."
 permalink: /contatti/
 ---
 

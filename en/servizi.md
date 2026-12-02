@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Services"
+noindex: true
 description: "Our services."
 author_profile: false
 ref: servizi
